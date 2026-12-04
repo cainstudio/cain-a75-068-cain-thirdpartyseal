@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 16037,
+      "sha256": "a4bb9505cd2d16eb567d1955e287245b4ec8c05278cb248a037e62bac73f2e52"
+    },
+    "report.md": {
+      "bytes": 2299,
+      "sha256": "28925487149fb0522ebf940bb8d1ed55b2e76fdf917f73ac9d42c8e237993e84"
+    }
+  },
+  "created_at": "2026-12-04T11:28:50Z",
+  "engine": "byo_agent",
+  "engine_module": "cain_a75_engines/byoagent/engine.py",
+  "name": "Third-Party Agent Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-068",
+  "status": "DELIVERABLE"
+}
